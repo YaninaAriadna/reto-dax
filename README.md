@@ -18,7 +18,7 @@ Parte de **Data Days: AI @Work** (2 de noviembre – 15 de diciembre de 2026) �
 
 | | |
 |---|---|
-| **Cierre de entregas y Vivo de soluciones** | miércoles **9 de diciembre de 2026** · 20:30 h Argentina · 18:30 h Perú<br>desde el canal de Deyvit, **Rapid Excel** → **[ver el vivo](https://www.youtube.com/live/3W-Olv5lTV4)** |
+| **Cierre de entregas y Vivo de soluciones** | jueves **17 de diciembre de 2026** · 21:00 h Argentina · 19:00 h Perú<br>desde el canal de Deyvit, **Rapid Excel** → **[ver el vivo](https://www.youtube.com/live/3W-Olv5lTV4)** |
 | **Nivel** | Básico a intermedio |
 | **Costo** | Gratis |
 | **Entregas** | **[Formulario de entrega](https://forms.cloud.microsoft/r/1PjMJy3hAm)** |
